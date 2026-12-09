@@ -96,12 +96,6 @@ Everything profiled for Garmin is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/garmin/](https://apis.io/graphqls/garmin/garmin-graphql/)
-
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -115,23 +109,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.garmin.com/)
 - [Documentation](https://developer.garmin.com/connect-iq/overview/)
 - [Blog](https://www.garmin.com/en-US/blog/)
-- [Terms of service](https://www.garmin.com/en-US/legal/connect-terms-of-use/)
+- [Security](https://www.garmin.com/en-US/legal/security)
+- [Terms of service](https://www.garmin.com/en-US/legal/terms-of-use)
 - [Privacy policy](https://www.garmin.com/en-US/privacy/connect/)
 - [GitHub](https://github.com/garmin)
 - [Status](https://connect.garmin.com/status/)
 
 ## API Evangelist rating
 
-**Kin Score 21.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 20.0** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 63.4 |
+| Discoverability | 64.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 42.9 |
-| Access clarity | 23.7 |
+| Access clarity | 19.1 |
 
 **Agent readiness 0.0** — human-only
 
@@ -156,8 +151,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 7.8** — Health
+**Regulatory alignment 3.1** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/garmin/](https://apis.io/providers/garmin/).
 
